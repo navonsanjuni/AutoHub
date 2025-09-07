@@ -1,0 +1,34 @@
+.profilePage {
+  max-width: 600px;
+  margin: 32px auto;
+  background: #fff;
+  border-radius: 16px;
+  box-shadow: 0 2px 16px rgba(0,0,0,0.08);
+  padding: 32px;
+}
+.profileAvatar {
+  width: 80px;
+  height: 80px;
+  margin-bottom: 16px;
+}
+.profileInfo {
+  margin-bottom: 24px;
+}
+.profileInfo .MuiTypography-root {
+  margin-bottom: 8px;
+}
+.profileOrders {
+  margin-top: 32px;
+}
+.profileOrderItem {
+  background: #f9f9f9;
+  border-radius: 8px;
+  margin-bottom: 16px;
+  padding: 16px;
+}
+.profileOrderItem strong {
+  color: #f57224;
+}
+.profileOrderItem .MuiListItemText-secondary {
+  color: #333;
+}

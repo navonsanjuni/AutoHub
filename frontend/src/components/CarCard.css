@@ -1,0 +1,30 @@
+.carCard {
+  width: 320px;
+  margin: 16px auto;
+  box-shadow: 0 2px 12px rgba(0,0,0,0.08);
+  border-radius: 12px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.carCard img {
+  object-fit: cover;
+  border-radius: 12px 12px 0 0;
+}
+
+.carCard .MuiCardContent-root {
+  text-align: left;
+  width: 100%;
+}
+
+.carCard .MuiTypography-h6 {
+  font-size: 1.3rem;
+  font-weight: 600;
+  margin-bottom: 8px;
+}
+
+.carCard .MuiCardActions-root {
+  justify-content: flex-end;
+  width: 100%;
+}
