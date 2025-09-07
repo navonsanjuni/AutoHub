@@ -97,13 +97,6 @@ npm run dev
 
 For local development, you can use [mkcert](https://github.com/FiloSottile/mkcert) to generate local SSL certificates and configure Express and Vite to use HTTPS.
 
----
-
-## Deployment
-
-You can deploy the backend on a Node.js server (e.g., Heroku, Render) and the frontend on Vercel, Netlify, or similar platforms.  
-**For Tomcat deployment:**  
-If you need to deploy on Tomcat, use a Java backend and package as a WAR file. For this Node.js project, deploy on Node.js-compatible platforms.
 
 ---
 
@@ -112,15 +105,7 @@ If you need to deploy on Tomcat, use a Java backend and package as a WAR file. F
 - **User Orders:** Only authenticated users can view and manage their own orders.
 - **Admin Features:** Only users with `role: "admin"` in MongoDB can add new car models.
 
----
 
-## How to Assign Admin Role
-
-1. Sign up as a normal user via Auth0.
-2. In MongoDB Atlas, find your user document in the `users` collection.
-3. Set `"role": "admin"` for your user.
-
----
 
 ## OWASP Top 10 Mitigation Summary
 
