@@ -58,9 +58,6 @@ VITE_AUTH0_CLIENT_ID=your-auth0-client-id
 VITE_AUTH0_AUDIENCE=your-auth0-api-identifier
 ```
 
-**Note:** Never commit `.env` files to GitHub.
-
----
 
 ### 2. **Database Setup**
 
