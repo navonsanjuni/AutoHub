@@ -1,0 +1,13 @@
+.admin-dashboard {
+  padding: 2rem;
+  background: #f9f9f9;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+}
+.admin-dashboard h2 {
+  color: #1976d2;
+  margin-bottom: 1rem;
+}
+.admin-dashboard p {
+  color: #333;
+}
